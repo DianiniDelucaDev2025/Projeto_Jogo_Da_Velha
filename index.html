@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Deluca IA Studio - Velha Infinita Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Velha Infinita</h1>
+        </header>
+        
+        <section class="setup-card">
+            <div class="mode-selection">
+                <button id="pve-btn" class="active">Vs Computador</button>
+                <button id="pvp-btn">Vs Humano</button>
+            </div>
+            
+            <div class="name-inputs">
+                <div class="input-group">
+                    <label>Jogador X</label>
+                    <input type="text" id="name-x" placeholder="Digite o nome" maxlength="12">
+                </div>
+                <div class="input-group hidden" id="group-o">
+                    <label>Jogador O</label>
+                    <input type="text" id="name-o" placeholder="Digite o nome" maxlength="12">
+                </div>
+            </div>
+
+            <div class="symbol-selection">
+                <span>Você joga de:</span>
+                <div class="btns-sym">
+                    <button id="select-x" class="active">X</button>
+                    <button id="select-o">O</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="scoreboard">
+            <div class="score-box x-theme">
+                <span class="label" id="display-name-x">Jogador X</span>
+                <span id="score-x">0</span>
+            </div>
+            <div class="score-box o-theme">
+                <span class="label" id="display-name-o">Computador</span>
+                <span id="score-o">0</span>
+            </div>
+        </section>
+
+        <div id="status-cda">Sua vez!</div>
+
+        <main class="board" id="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </main>
+
+        <button id="reset-btn">Zerar Placar e Jogo</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
